@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Tiny Message For You</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    font-family:'Quicksand', sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ffe5ef 0%,
+        #f7dfff 50%,
+        #fff1f8 100%
+    );
+}
+
+.card{
+    max-width:600px;
+    width:100%;
+
+    background:rgba(255,255,255,0.75);
+
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+
+    border-radius:35px;
+
+    padding:50px 35px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,0.08);
+}
+
+.cloud{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+h1{
+    font-family:'Playfair Display', serif;
+    color:#ff77b4;
+    font-size:48px;
+    line-height:1.2;
+    margin-bottom:15px;
+}
+
+.divider{
+    font-size:24px;
+    color:#ff9cc9;
+    margin-bottom:30px;
+}
+
+.message{
+    font-size:21px;
+    color:#555;
+    line-height:1.9;
+}
+
+.message p{
+    margin-bottom:28px;
+}
+
+.footer{
+    margin-top:20px;
+    font-size:22px;
+    color:#ff89be;
+}
+
+@media(max-width:600px){
+
+    h1{
+        font-size:38px;
+    }
+
+    .message{
+        font-size:18px;
+    }
+
+    .card{
+        padding:40px 25px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="cloud">☁️</div>
+
+    <h1>
+        A Tiny Message<br>
+        For You
+    </h1>
+
+    <div class="divider"></div>
+
+    <div class="message">
+
+        <p>
+            I hope you're enjoying your week so far and that you like this. I’ve made a promise to you that I wouldn’t be intense, so I’m trying my best to prove it to you ☺️
+        </p>
+
+    </div>
+
+    <div class="footer">
+
+</div>
+
+</body>
+</html>
